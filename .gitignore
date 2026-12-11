@@ -24,3 +24,6 @@ venv/
 # OS files
 .DS_Store
 Thumbs.db
+# Ignore all trained model files
+*.keras
+*.h5
